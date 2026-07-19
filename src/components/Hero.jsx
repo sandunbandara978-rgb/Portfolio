@@ -44,7 +44,7 @@ export default function Hero() {
       <div className="absolute bottom-1/4 right-1/10 w-96 h-96 rounded-full bg-teal-400/20 dark:bg-teal-600/10 blur-3xl animate-pulse-slow"></div>
 
       <div className="max-w-7xl mx-auto px-6 md:px-12 w-full grid grid-cols-1 md:grid-cols-12 gap-12 items-center relative z-10">
-        
+
         {/* Profile Image (Left/Right depending on preference - usually Left on mobile, Right on desktop) */}
         <div className="md:col-span-5 flex justify-center md:order-last">
           <motion.div
@@ -55,7 +55,7 @@ export default function Hero() {
           >
             {/* Glowing Ring Effect */}
             <div className="absolute -inset-1 bg-gradient-to-r from-blue-600 to-teal-500 rounded-full blur opacity-40 group-hover:opacity-100 transition duration-1000 group-hover:duration-200 animate-tilt"></div>
-            
+
             <div className="w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden border-4 border-white dark:border-slate-900 shadow-2xl relative animate-float">
               <img
                 src={profileImg}
@@ -116,7 +116,7 @@ export default function Hero() {
           >
             Welcome to my space
           </motion.h4>
-          
+
           <motion.h1
             variants={itemVariants}
             className="text-4xl md:text-6xl font-extrabold text-slate-900 dark:text-white leading-tight"
@@ -173,8 +173,8 @@ export default function Hero() {
           {/* Buttons */}
           <motion.div variants={itemVariants} className="flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
             <a
-              href="/cv.pdf"
-              download="Sandun_Bandara_CV.pdf"
+              href="/Sandun_Bandara_Final.pdf"
+              download="Sandun_Bandara_Final.pdf"
               className="px-8 py-3.5 bg-gradient-to-r from-blue-600 to-teal-500 text-white font-semibold rounded-lg shadow-lg hover:shadow-blue-500/20 dark:hover:shadow-teal-500/20 hover:scale-105 active:scale-98 transition text-center cursor-pointer"
             >
               Download CV
